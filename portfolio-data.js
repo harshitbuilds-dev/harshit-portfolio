@@ -27,90 +27,129 @@ const PORTFOLIO_DATA = {
   },
 
   // =====================================================================
-  // SKILLS (Categorized with direct links to project code / PRs)
+  // SKILLS (Categorized with exact project usage & direct code links)
   // =====================================================================
   skillsCategories: [
     {
-      categoryName: "Programming & Frameworks",
-      icon: "fa-code",
+      categoryName: "Backend & Web Architecture",
+      icon: "fa-server",
       skills: [
         {
-          name: "Python (3.10+ / 3.12+)",
+          name: "Python (3.12+ / 3.14+)",
           proficiency: "Core Language",
-          appliedInTitle: "Career Explorer (FastAPI) & Vision Controller",
+          whereUsed: "Primary language across both systems: powers async backend routing in Career Explorer and the real-time optical tracking loop in macOS Gesture Control.",
+          appliedInTitle: "Career Explorer & macOS Vision Controller",
           appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
         },
         {
-          name: "FastAPI & HTMX 2.0",
-          proficiency: "Full-Stack Dev",
-          appliedInTitle: "Server-Driven UI & Async REST Endpoints",
+          name: "FastAPI & Uvicorn",
+          proficiency: "Async Web Framework",
+          whereUsed: "Architected non-blocking REST endpoints, route handlers, dynamic JSON responses, and background task pipelines in Career Explorer.",
+          appliedInTitle: "Career Explorer • main.py & route services",
           appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
         },
         {
-          name: "C / C++",
-          proficiency: "Foundational",
-          appliedInTitle: "DSA & Algorithmic Problem Solving",
-          appliedInUrl: "https://github.com/harshitbuilds-dev"
+          name: "HTMX 2.0 (Server-Driven UI)",
+          proficiency: "Reactive Frontend",
+          whereUsed: "Powers sub-millisecond debounced career search, partial DOM swaps, and multi-step intake wizard without full-page reloads.",
+          appliedInTitle: "Career Explorer • templates/ & search components",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
         },
         {
-          name: "Tailwind CSS & Responsive UI",
-          proficiency: "Proficient",
-          appliedInTitle: "Class-Based Dark/Light UI System",
+          name: "Tailwind CSS & Jinja2",
+          proficiency: "UI/UX Engineering",
+          whereUsed: "Engineered responsive interface with class-based dark/light mode, system preference sync, and modular Jinja2 template components.",
+          appliedInTitle: "Career Explorer • templates/ & static UI",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
+        },
+        {
+          name: "Pydantic (v2) Schemas",
+          proficiency: "Data Validation",
+          whereUsed: "Defined rigid type schemas for 300+ career pathways, 10-dimensional student profile intake, and fail-safe JSON parsing.",
+          appliedInTitle: "Career Explorer • data models & validation",
           appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
         }
       ]
     },
     {
-      categoryName: "AI / ML & Computer Vision",
+      categoryName: "Computer Vision & Applied AI",
       icon: "fa-brain",
       skills: [
         {
-          name: "MediaPipe Hands & OpenCV",
-          proficiency: "Applied Vision",
-          appliedInTitle: "Real-Time 21-Landmark Vision Tracking Pipeline",
+          name: "MediaPipe Hands (Google ML)",
+          proficiency: "Real-Time Tracking",
+          whereUsed: "Extracts 21 3D hand landmarks per video frame from live webcam feed with skeletal bone tracking for gesture control.",
+          appliedInTitle: "macOS Gesture Control • mac_gesture_control.py",
           appliedInUrl: "https://github.com/harshitbuilds-dev/mac-gesture-control"
         },
         {
-          name: "LLM Orchestration (Gemini API)",
-          proficiency: "Applied AI",
-          appliedInTitle: "Dual-Model Self-Correcting Counselor Agents",
-          appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
-        },
-        {
-          name: "RapidFuzz & Levenshtein Search",
-          proficiency: "Algorithmic",
-          appliedInTitle: "Sub-Millisecond Typo-Tolerant Career Querying",
-          appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
-        },
-        {
-          name: "NumPy & Scientific Python",
-          proficiency: "Applied",
-          appliedInTitle: "Geometric Vector Math & Coordinate Mapping",
+          name: "OpenCV (cv2)",
+          proficiency: "Computer Vision",
+          whereUsed: "Handles camera feed capture, frame mirroring, color space conversion, visual HUD rendering, and boundary margin clipping.",
+          appliedInTitle: "macOS Gesture Control • video processing loop",
           appliedInUrl: "https://github.com/harshitbuilds-dev/mac-gesture-control"
+        },
+        {
+          name: "NumPy & Vector Mathematics",
+          proficiency: "Numerical Computing",
+          whereUsed: "Normalizes 21 coordinate points relative to wrist & palm scale, generating 42D unit vectors and computing cosine similarity dot products.",
+          appliedInTitle: "macOS Gesture Control • record_gestures.py",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/mac-gesture-control"
+        },
+        {
+          name: "Google Gemini API (Dual Agents)",
+          proficiency: "LLM Orchestration",
+          whereUsed: "Engineered 2-agent system: Model 1 generates stream roadmaps while Model 2 (Senior Auditor) verifies negative constraints & budget feasibility.",
+          appliedInTitle: "Career Explorer • services/ai_counselor.py",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
+        },
+        {
+          name: "RapidFuzz (C++ Accelerated)",
+          proficiency: "Fuzzy Search Engine",
+          whereUsed: "Executes sub-millisecond typo-tolerant Levenshtein distance searches across 300+ careers, categories, tags, and skill keywords.",
+          appliedInTitle: "Career Explorer • live search engine",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
         }
       ]
     },
     {
-      categoryName: "Developer Tools & Systems",
+      categoryName: "OS Integration & Dev Tooling",
       icon: "fa-terminal",
       skills: [
         {
-          name: "Git & GitHub Workflows",
-          proficiency: "Core Competency",
-          appliedInTitle: "10 merged PRs to S-AI-Projects/first-contributions",
-          appliedInUrl: "https://github.com/S-AI-Projects/first-contributions/pulls?q=author%3Aharshitbuilds-dev"
-        },
-        {
-          name: "macOS CoreGraphics / Quartz",
-          proficiency: "OS Integration",
-          appliedInTitle: "Low-Latency C-API Native Event Dispatching",
+          name: "macOS Quartz & CoreGraphics",
+          proficiency: "Low-Level OS API",
+          whereUsed: "Low-latency C-bindings to Apple event taps (CGEventCreateMouseEvent) for cursor steering, single-shot click dispatching, and trackpad scrolling.",
+          appliedInTitle: "macOS Gesture Control • native OS event dispatching",
           appliedInUrl: "https://github.com/harshitbuilds-dev/mac-gesture-control"
         },
         {
-          name: "Linux & Bash Scripting",
-          proficiency: "Proficient",
-          appliedInTitle: "Shell Environments, Pytest & CI Automation",
-          appliedInUrl: "https://github.com/harshitbuilds-dev"
+          name: "Finite-State Machine Design",
+          proficiency: "Systems Architecture",
+          whereUsed: "Architected the Modal Safety Engine separating [Mouse Mode] (movement) from [Action Mode] (cursor lock & clicks) to prevent transit misclicks.",
+          appliedInTitle: "macOS Gesture Control • modal state machine",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/mac-gesture-control"
+        },
+        {
+          name: "JSON Serialization & Calibration",
+          proficiency: "Model Persistence",
+          whereUsed: "Built interactive calibration tool (record_gestures.py) serializing custom geometric landmark vectors into reusable JSON presets.",
+          appliedInTitle: "macOS Gesture Control • custom_gestures.json",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/mac-gesture-control"
+        },
+        {
+          name: "Astral uv Package Manager",
+          proficiency: "Modern Toolchain",
+          whereUsed: "Utilized next-generation Python package management for lightning-fast dependency resolution and virtual environment isolation.",
+          appliedInTitle: "Career Explorer • managed with Astral uv",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
+        },
+        {
+          name: "Git & GitHub Workflows",
+          proficiency: "Open-Source Workflows",
+          whereUsed: "Authored 10 merged pull requests in S-AI-Projects/first-contributions and managed production repositories on GitHub.",
+          appliedInTitle: "10 merged PRs (#71–80) • S-AI-Projects",
+          appliedInUrl: "https://github.com/S-AI-Projects/first-contributions/pulls?q=author%3Aharshitbuilds-dev"
         }
       ]
     }

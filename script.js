@@ -324,6 +324,7 @@
                   <span class="skill-entry-name">${s.name}</span>
                   <span class="skill-entry-badge">${s.proficiency}</span>
                 </div>
+                ${s.whereUsed ? `<p class="skill-usage-note">${s.whereUsed}</p>` : ''}
                 <a href="${s.appliedInUrl}" target="_blank" rel="noopener noreferrer" class="skill-applied-link" title="Verify applied code in repository">
                   <i class="fa-solid fa-link"></i> Applied in: ${s.appliedInTitle}
                 </a>

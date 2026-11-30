@@ -608,7 +608,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.35rem;
 }
 
 .skill-entry-name {
@@ -624,6 +624,13 @@ body {
   background: rgba(197, 160, 89, 0.12);
   color: var(--text-accent);
   border: 1px solid var(--border-color);
+}
+
+.skill-usage-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin: 0.35rem 0 0.55rem;
 }
 
 .skill-applied-link {
