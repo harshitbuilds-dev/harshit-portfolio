@@ -27,18 +27,24 @@ const PORTFOLIO_DATA = {
   },
 
   // =====================================================================
-  // SKILLS
+  // SKILLS (Categorized with direct links to project code / PRs)
   // =====================================================================
   skillsCategories: [
     {
-      categoryName: "Programming Languages",
+      categoryName: "Programming & Frameworks",
       icon: "fa-code",
       skills: [
         {
-          name: "Python (3.10+)",
+          name: "Python (3.10+ / 3.12+)",
           proficiency: "Core Language",
-          appliedInTitle: "AI/ML Scripts & Automation Projects",
-          appliedInUrl: "https://github.com/harshitbuilds-dev"
+          appliedInTitle: "Career Explorer (FastAPI) & Vision Controller",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
+        },
+        {
+          name: "FastAPI & HTMX 2.0",
+          proficiency: "Full-Stack Dev",
+          appliedInTitle: "Server-Driven UI & Async REST Endpoints",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
         },
         {
           name: "C / C++",
@@ -47,45 +53,45 @@ const PORTFOLIO_DATA = {
           appliedInUrl: "https://github.com/harshitbuilds-dev"
         },
         {
-          name: "JavaScript / Web Basics",
+          name: "Tailwind CSS & Responsive UI",
           proficiency: "Proficient",
-          appliedInTitle: "Interactive Web & UI Components",
-          appliedInUrl: "https://github.com/harshitbuilds-dev"
-        },
-        {
-          name: "SQL & Relational DBs",
-          proficiency: "Applied",
-          appliedInTitle: "Database Design & Queries",
-          appliedInUrl: "https://github.com/harshitbuilds-dev"
+          appliedInTitle: "Class-Based Dark/Light UI System",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
         }
       ]
     },
     {
-      categoryName: "AI / ML & Computational Tools",
+      categoryName: "AI / ML & Computer Vision",
       icon: "fa-brain",
       skills: [
         {
-          name: "NumPy & Pandas",
+          name: "MediaPipe Hands & OpenCV",
+          proficiency: "Applied Vision",
+          appliedInTitle: "Real-Time 21-Landmark Vision Tracking Pipeline",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/mac-gesture-control"
+        },
+        {
+          name: "LLM Orchestration (Gemini API)",
+          proficiency: "Applied AI",
+          appliedInTitle: "Dual-Model Self-Correcting Counselor Agents",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
+        },
+        {
+          name: "RapidFuzz & Levenshtein Search",
+          proficiency: "Algorithmic",
+          appliedInTitle: "Sub-Millisecond Typo-Tolerant Career Querying",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer"
+        },
+        {
+          name: "NumPy & Scientific Python",
           proficiency: "Applied",
-          appliedInTitle: "Data Processing & Matrix Operations",
-          appliedInUrl: "https://github.com/harshitbuilds-dev"
-        },
-        {
-          name: "Scikit-Learn",
-          proficiency: "Foundational",
-          appliedInTitle: "Supervised & Unsupervised Models",
-          appliedInUrl: "https://github.com/harshitbuilds-dev"
-        },
-        {
-          name: "Jupyter & Colab Workflows",
-          proficiency: "Proficient",
-          appliedInTitle: "Model Experimentation Notebooks",
-          appliedInUrl: "https://github.com/harshitbuilds-dev"
+          appliedInTitle: "Geometric Vector Math & Coordinate Mapping",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/mac-gesture-control"
         }
       ]
     },
     {
-      categoryName: "Developer Tools & Version Control",
+      categoryName: "Developer Tools & Systems",
       icon: "fa-terminal",
       skills: [
         {
@@ -95,15 +101,15 @@ const PORTFOLIO_DATA = {
           appliedInUrl: "https://github.com/S-AI-Projects/first-contributions/pulls?q=author%3Aharshitbuilds-dev"
         },
         {
-          name: "Linux & Command Line",
-          proficiency: "Proficient",
-          appliedInTitle: "Shell Scripts & Environment Config",
-          appliedInUrl: "https://github.com/harshitbuilds-dev"
+          name: "macOS CoreGraphics / Quartz",
+          proficiency: "OS Integration",
+          appliedInTitle: "Low-Latency C-API Native Event Dispatching",
+          appliedInUrl: "https://github.com/harshitbuilds-dev/mac-gesture-control"
         },
         {
-          name: "VS Code & Debugging",
-          proficiency: "Daily Driver",
-          appliedInTitle: "Development & Testing Environments",
+          name: "Linux & Bash Scripting",
+          proficiency: "Proficient",
+          appliedInTitle: "Shell Environments, Pytest & CI Automation",
           appliedInUrl: "https://github.com/harshitbuilds-dev"
         }
       ]
@@ -238,24 +244,24 @@ const PORTFOLIO_DATA = {
   // =====================================================================
   projects: [
     {
-      title: "Hand Gesture Recognition & Control System",
-      tagline: "Computer vision-based human-computer interaction system utilizing MediaPipe and OpenCV.",
-      repoUrl: "https://github.com/harshitbuilds-dev",
-      liveUrl: "",
-      techStack: ["Python", "OpenCV", "MediaPipe", "NumPy"],
-      problemStatement: "Traditional keyboard-and-mouse interfaces lack natural, touchless interaction paradigms for accessibility and hands-free control scenarios.",
-      solutionArchitecture: "Engineered a real-time vision pipeline that extracts 21 hand landmarks per frame, detects gesture vectors through geometric angle calculations, and translates gestures into OS-level commands with minimal latency.",
-      individualContribution: "Sole developer: configured real-time video stream ingestion, tuned landmark detection thresholds for varying lighting conditions, and packaged user configuration presets."
+      title: "Career Explorer & AI Career Counselor",
+      tagline: "Intelligent full-stack career discovery platform and dual-model self-correcting AI guidance companion navigating 300+ career pathways.",
+      repoUrl: "https://github.com/harshitbuilds-dev/carrier-Explorer",
+      liveUrl: "https://carrier-explorer.vercel.app",
+      techStack: ["Python 3.14+", "FastAPI", "HTMX 2.0", "Tailwind CSS", "RapidFuzz", "Google Gemini API", "uv"],
+      problemStatement: "High school and college students frequently struggle with fragmented, generic career guidance and miss critical entrance deadlines. Traditional counseling platforms offer static, one-size-fits-all questionnaires without negative constraint auditing (e.g. eliminating paths involving disliked subjects) or realistic salary ROI timelines.",
+      solutionArchitecture: "Architected an asynchronous, server-driven UI (SDUI) system with FastAPI and HTMX that enables sub-millisecond, typo-tolerant search across 300+ career profiles and 50 industry categories using C++ accelerated RapidFuzz string matching. Engineered a Dual-Model Self-Correcting AI Counselor: Model 1 (Generator) synthesizes comprehensive stream roadmaps and exam strategies based on 10-dimensional student profiling, while Model 2 (Senior Critic & Auditor) strictly audits negative constraints, budget viability, and subject feasibility with deterministic rule-based local fallbacks.",
+      individualContribution: "Conceived and built during my first Hackathon (Hackofest) with team 'Deadline Dodgers', where my core role was Full-Stack Developer. Following the hackathon, I independently took full ownership to re-engineer, expand, and polish the platform: authored the dual-agent LLM verification loop, migrated the frontend to reactive partial swapping via HTMX 2.0 with class-based Tailwind dark/light mode, expanded the database to 300+ career profiles with entrance exam mapping (JEE, NEET, CLAT, CUET, CAT), and deployed the production app on Vercel."
     },
     {
-      title: "AI-Powered Academic Assistant",
-      tagline: "Intelligent document retrieval and summarization tool for technical coursework.",
-      repoUrl: "https://github.com/harshitbuilds-dev",
+      title: "macOS Hand Gesture Control & Custom Trainer",
+      tagline: "Real-time contactless human-computer interface controlling macOS cursor, mouse clicks, scrolling, and system features via computer vision.",
+      repoUrl: "https://github.com/harshitbuilds-dev/mac-gesture-control",
       liveUrl: "",
-      techStack: ["Python", "Natural Language Processing", "Streamlit", "APIs"],
-      problemStatement: "Students spend disproportionate time manually searching through dense academic textbooks and research papers to locate key definitions and summaries.",
-      solutionArchitecture: "Developed a text preprocessing and vector embedding search pipeline that ingests PDF notes, indexes key concepts, and delivers context-aware concise explanations on demand.",
-      individualContribution: "Designed the document parser, engineered prompt-retrieval chaining, and built the interactive web interface for seamless query interactions."
+      techStack: ["Python 3.12+", "MediaPipe Hands", "OpenCV", "macOS Quartz / CoreGraphics", "NumPy"],
+      problemStatement: "Standard physical peripherals (mice, trackpads) create accessibility barriers for motor-impaired individuals and limit hands-free computer interaction in sterile, presentation, or culinary environments. Traditional webcam-based cursor controllers suffer from jittery tracking, accidental misclicks during transit, and sluggish response rates.",
+      solutionArchitecture: "Engineered a high-performance vision pipeline utilizing MediaPipe hand landmark detection integrated with native macOS Quartz / CoreGraphics C-bindings for sub-millisecond event dispatching. Designed a state-machine Modal Safety Architecture: '[Mouse Mode]' locks all click actions to guarantee zero accidental misclicks while navigating, while an intuitive switch gesture shifts into '[Action Mode]' with instantaneous cursor freezing for single-shot left/right clicks, 3x accelerated two-finger scrolling, and system audio control. Applied exponential moving average smoothing (0.42) and dead-zone filtering (1.2) to eliminate webcam sensor noise.",
+      individualContribution: "Sole developer: built the end-to-end vision tracking loop, calibrated ergonomic boundary margins (FRAME_MARGIN_X: 0.22, FRAME_MARGIN_Y: 0.25) enabling wrist-movement screen traversal, implemented a single-shot click dispatching engine to eliminate pose-hold click spam, and created the interactive gesture trainer (`record_gestures.py`) that captures and serializes custom geometric landmark vectors into reusable JSON presets."
     }
   ],
 
