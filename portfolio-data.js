@@ -257,7 +257,7 @@ const PORTFOLIO_DATA = {
       title: "macOS Hand Gesture Control & Custom Trainer",
       tagline: "Real-time contactless human-computer interface controlling macOS cursor, mouse clicks, scrolling, and system features via computer vision.",
       repoUrl: "https://github.com/harshitbuilds-dev/mac-gesture-control",
-      liveUrl: "",
+      liveUrl: "gesture-demo/",
       techStack: ["Python 3.12+", "MediaPipe Hands", "OpenCV", "macOS Quartz / CoreGraphics", "NumPy"],
       problemStatement: "Standard physical peripherals (mice, trackpads) create accessibility barriers for motor-impaired individuals and limit hands-free computer interaction in sterile, presentation, or culinary environments. Traditional webcam-based cursor controllers suffer from jittery tracking, accidental misclicks during transit, and sluggish response rates.",
       solutionArchitecture: "Engineered a high-performance vision pipeline utilizing MediaPipe hand landmark detection integrated with native macOS Quartz / CoreGraphics C-bindings for sub-millisecond event dispatching. Designed a state-machine Modal Safety Architecture: '[Mouse Mode]' locks all click actions to guarantee zero accidental misclicks while navigating, while an intuitive switch gesture shifts into '[Action Mode]' with instantaneous cursor freezing for single-shot left/right clicks, 3x accelerated two-finger scrolling, and system audio control. Applied exponential moving average smoothing (0.42) and dead-zone filtering (1.2) to eliminate webcam sensor noise.",
