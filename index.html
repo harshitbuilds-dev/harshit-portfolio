@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshit Jha | Software Engineering & AI Portfolio</title>
+  <meta name="description" content="Portfolio of Harshit Jha, 1st Year B.Tech Computer Science (AI & ML) student at Newton School of Technology (ADYPU). Passionate about Applied AI, ML systems, and open-source software engineering.">
+
+  <!-- Google Fonts: Cinzel & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Scroll Progress Indicator -->
+  <div id="scroll-progress-bar"></div>
+
+  <!-- Radial Theme Switch Transition Ripple -->
+  <div id="theme-transition-ripple"></div>
+
+  <!-- Ambient Celestial Constellation Background -->
+  <canvas id="celestial-canvas"></canvas>
+
+  <!-- =======================================================================
+       TOP NAVIGATION BAR
+       ======================================================================= -->
+  <header class="portfolio-nav" id="top-nav">
+    <div class="nav-container">
+      <a href="#about" class="nav-brand">
+        <div class="brand-icon">
+          <i class="fa-solid fa-terminal"></i>
+        </div>
+        <div class="brand-text-block">
+          <span class="brand-name" id="nav-student-name">Harshit Jha</span>
+          <span class="brand-subtitle">AI & ML • Software Engineering</span>
+        </div>
+      </a>
+
+      <!-- Professional Navigation Menu -->
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#about" class="nav-link active">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contributions" class="nav-link">GitHub Contributions</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education & Achievements</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Light / Dark Mode Toggle Button -->
+        <button class="theme-toggle-btn" id="theme-mode-btn" title="Toggle Light / Dark Mode" aria-label="Toggle Theme Mode">
+          <i class="fa-solid fa-moon" id="theme-icon"></i>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-toggle-btn" id="mobile-toggle-btn" aria-label="Toggle Navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =======================================================================
+       SECTION 1: ABOUT ME
+       ======================================================================= -->
+  <section class="section-wrapper" id="about" style="padding-top: 7.5rem;">
+    <div class="section-header">
+      <span class="section-tag"><i class="fa-solid fa-user"></i> About Me</span>
+      <h1 class="section-title">Engineering <span class="accent-title">Profile</span></h1>
+      <p class="section-desc">Academic background, technical focus areas, and professional aspirations.</p>
+    </div>
+
+    <div class="hero-about-grid">
+      <!-- Left: Bio & Academic Statement -->
+      <div class="about-lead-box">
+        <div class="academic-badge" id="hero-academic-badge">
+          <i class="fa-solid fa-graduation-cap"></i> <span id="about-degree-tag">B.Tech in Computer Science (AI & ML) • 1st Year</span>
+        </div>
+
+        <h2 class="about-name-headline" id="about-full-name">Harshit Jha</h2>
+        <div class="about-role-sub" id="about-target-role">Aspiring AI/ML & Open-Source Software Engineer</div>
+
+        <p class="about-bio-text" id="about-bio-paragraph">
+          I am a first-year undergraduate pursuing a B.Tech in Computer Science (AI & ML) at Newton School of Technology (ADYPU). My technical focus centers on Applied Artificial Intelligence, Machine Learning algorithms, and modern software engineering. Driven by a passion for open-source development, my immediate next goal is cracking a high-impact internship in Google Summer of Code (GSoC) to build scalable, community-driven systems.
+        </p>
+
+        <!-- Key Highlights Grid -->
+        <div class="about-highlights-grid" id="about-highlights-grid">
+          <!-- Injected dynamically from portfolio-data.js -->
+        </div>
+      </div>
+
+      <!-- Right: Professional Profile Card & Headshot Frame -->
+      <div class="professional-profile-card">
+        <div class="profile-avatar-frame" id="profile-avatar-frame">
+          <img class="profile-avatar-img" src="profile.jpg" alt="Harshit Jha" onerror="this.style.display='none'; document.getElementById('profile-avatar-fallback').style.display='flex';">
+          <div class="profile-avatar-fallback" id="profile-avatar-fallback" style="display: none;">
+            <i class="fa-solid fa-user"></i>
+          </div>
+        </div>
+
+        <h3 class="profile-card-name" id="profile-card-name">Harshit Jha</h3>
+        <p class="profile-card-role" id="profile-card-role">B.Tech in CS (AI & ML) • NST (ADYPU)</p>
+
+        <div class="profile-meta-pills">
+          <div class="profile-meta-pill">
+            <i class="fa-solid fa-circle-check" style="color: var(--status-merged-text);"></i>
+            <span>Targeting GSoC & SWE Internships</span>
+          </div>
+          <div class="profile-meta-pill" id="profile-location-pill">
+            <i class="fa-solid fa-location-dot"></i>
+            <span id="profile-card-location">Pune, India (NST ADYPU)</span>
+          </div>
+        </div>
+
+        <div class="profile-card-actions">
+          <a href="#contact" class="btn-card-action">
+            <i class="fa-solid fa-envelope"></i> Contact Me
+          </a>
+          <a href="https://github.com/harshitbuilds-dev" target="_blank" rel="noopener noreferrer" class="btn-card-action">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 2: SKILLS
+       ======================================================================= -->
+  <section class="section-wrapper" id="skills">
+    <div class="section-header">
+      <span class="section-tag"><i class="fa-solid fa-screwdriver-wrench"></i> Technical Stack</span>
+      <h2 class="section-title">Technical <span class="accent-title">Skills</span></h2>
+      <p class="section-desc">
+        Categorized technical skills with direct hyperlinks to relevant project code and pull requests demonstrating applied experience.
+      </p>
+    </div>
+
+    <div class="skills-container-grid" id="skills-container-grid">
+      <!-- Injected dynamically from portfolio-data.js -->
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 3: GITHUB & OPEN-SOURCE CONTRIBUTIONS
+       ======================================================================= -->
+  <section class="section-wrapper" id="contributions">
+    <div class="section-header">
+      <span class="section-tag"><i class="fa-brands fa-github"></i> Open Source</span>
+      <h2 class="section-title">GitHub & <span class="accent-title">Open-Source Contributions</span></h2>
+      <p class="section-desc">
+        Verified pull requests submitted to primary project repositories, detailing task implementations, code modifications, and technical rationales.
+      </p>
+    </div>
+
+    <!-- Repository Identifier Banner -->
+    <div class="repo-summary-banner">
+      <div class="repo-left-block">
+        <div class="repo-icon-seal">
+          <i class="fa-brands fa-github"></i>
+        </div>
+        <div class="repo-details">
+          <h4 id="sai-repo-name">harshitbuilds-dev/Engineering-Projects</h4>
+          <p id="sai-repo-note">Primary engineering repository tracking task implementations and pull request submissions.</p>
+        </div>
+      </div>
+      <a href="https://github.com/harshitbuilds-dev" target="_blank" rel="noopener noreferrer" class="btn-github-pr" id="sai-repo-btn">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Repository
+      </a>
+    </div>
+
+    <!-- Pull Requests Stack -->
+    <div class="pr-cards-stack" id="sai-pr-stack">
+      <!-- Injected dynamically from portfolio-data.js -->
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 4: PROJECTS
+       ======================================================================= -->
+  <section class="section-wrapper" id="projects">
+    <div class="section-header">
+      <span class="section-tag"><i class="fa-solid fa-laptop-code"></i> Engineering Systems</span>
+      <h2 class="section-title">Featured <span class="accent-title">Projects</span></h2>
+      <p class="section-desc">
+        Detailed overviews of featured engineering systems, detailing problem scope, architectural solutions, individual contribution, and documentation.
+      </p>
+    </div>
+
+    <div class="projects-stack" id="projects-stack">
+      <!-- Injected dynamically from portfolio-data.js -->
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 5: EDUCATION AND ACHIEVEMENTS
+       ======================================================================= -->
+  <section class="section-wrapper" id="education">
+    <div class="section-header">
+      <span class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Academic & Honors</span>
+      <h2 class="section-title">Education & <span class="accent-title">Achievements</span></h2>
+      <p class="section-desc">
+        Formal academic credentials alongside verified competitive accomplishments, certifications, and hackathons with verification links.
+      </p>
+    </div>
+
+    <div class="education-achievements-grid">
+      <!-- Left Column: Academic Background -->
+      <div class="edu-column">
+        <div class="column-header-row">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <h3>Academic Background</h3>
+        </div>
+        <div id="education-list">
+          <!-- Injected dynamically from portfolio-data.js -->
+        </div>
+      </div>
+
+      <!-- Right Column: Verified Achievements -->
+      <div class="achievements-column">
+        <div class="column-header-row">
+          <i class="fa-solid fa-trophy"></i>
+          <h3>Verified Accomplishments</h3>
+        </div>
+        <div id="achievements-list">
+          <!-- Injected dynamically from portfolio-data.js -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 6: CONTACT
+       ======================================================================= -->
+  <section class="section-wrapper" id="contact">
+    <div class="section-header">
+      <span class="section-tag"><i class="fa-solid fa-paper-plane"></i> Get In Touch</span>
+      <h2 class="section-title">Contact & <span class="accent-title">Profiles</span></h2>
+      <p class="section-desc">
+        Functional communication channels and verified profiles. GitHub handle matches the official pull request submission account.
+      </p>
+    </div>
+
+    <div class="contact-cards-grid">
+      <!-- 1. Email -->
+      <div class="contact-card-box">
+        <div class="contact-icon-orb">
+          <i class="fa-solid fa-envelope"></i>
+        </div>
+        <h4>Professional Email</h4>
+        <p id="contact-email-val">harshitjha0415@gmail.com</p>
+        <a href="mailto:harshitjha0415@gmail.com" class="btn-contact-action" id="contact-email-btn">
+          <i class="fa-solid fa-paper-plane"></i> Send Email
+        </a>
+      </div>
+
+      <!-- 2. GitHub -->
+      <div class="contact-card-box">
+        <div class="contact-icon-orb">
+          <i class="fa-brands fa-github"></i>
+        </div>
+        <h4>Official GitHub Profile</h4>
+        <p id="contact-github-handle">@harshitbuilds-dev</p>
+        <a href="https://github.com/harshitbuilds-dev" target="_blank" rel="noopener noreferrer" class="btn-contact-action" id="contact-github-btn">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> View Profile
+        </a>
+      </div>
+
+      <!-- 3. LinkedIn -->
+      <div class="contact-card-box">
+        <div class="contact-icon-orb">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </div>
+        <h4>LinkedIn Profile</h4>
+        <p>Verified Professional Profile</p>
+        <a href="https://www.linkedin.com/in/harshit--jha/" target="_blank" rel="noopener noreferrer" class="btn-contact-action" id="contact-linkedin-btn">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Connect
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       FOOTER
+       ======================================================================= -->
+  <footer class="portfolio-footer">
+    <div class="footer-inner">
+      <div>Harshit Jha • Software Engineering & Applied AI Portfolio</div>
+      <div style="font-size: 0.78rem;">Designed & Built with Pure Web Standards (HTML5 / CSS3 / ES6+ JavaScript)</div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="portfolio-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
